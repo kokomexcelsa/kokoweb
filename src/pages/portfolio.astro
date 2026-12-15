@@ -2,6 +2,39 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { withBase } from '../utils/url';
 
+const recentWorks = [
+  {
+    title: 'Model Armor × LangGraph：報帳授權範例',
+    category: 'DevFest Taipei 2026',
+    url: 'https://github.com/Ko-Ko-Kirk/2026GoogleDevFestTaipei-Workshop',
+    summary: '五個可重跑的合成案例，用來分辨掃描、模型判斷和工具實際執行。'
+  },
+  {
+    title: 'Microsoft Agent Framework × LangGraph：A2A 公開範例',
+    category: 'COSCUP 2026 → Azure App Service Community Standup',
+    url: 'https://github.com/Ko-Ko-Kirk/2026-coscup-maf-langgraph-a2a-demo',
+    summary: '從 COSCUP 的原始碼比較延伸到微軟社群直播：用 Builder 部署庫存服務，讓本機用戶端透過 A2A 呼叫。'
+  },
+  {
+    title: 'Microsoft AI Agents for Beginners #808',
+    category: '開源貢獻 · 已合併',
+    url: 'https://github.com/microsoft/ai-agents-for-beginners/pull/808',
+    summary: '修正第 7 課的 .NET 範例，讓規劃器實際收到路由指示。'
+  },
+  {
+    title: 'LangChain Azure #1160',
+    category: '開源貢獻 · 已合併',
+    url: 'https://github.com/langchain-ai/langchain-azure/pull/1160',
+    summary: '修正工具回傳錯誤時，OpenTelemetry 追蹤誤記成成功的問題。'
+  },
+  {
+    title: '大魔術熊貓工程師技術部落格',
+    category: '網站改版 · 2026',
+    url: 'https://github.com/magic-panda-engineer/magic-panda-engineer.github.io/pull/1',
+    summary: '把原本的 Hexo 部落格遷移到 Astro，保留歷史文章網址。'
+  }
+];
+
 const works = [
   {
     title: 'AI 房價預測服務',
@@ -56,15 +89,31 @@ const works = [
 
 <BaseLayout
   title="作品集 | 大魔術熊貓工程師"
-  description="Ko Ko 大魔術熊貓工程師過去接案與產品實作中較具代表性的作品整理。"
+  description="Ko Ko 的近期公開範例、開源貢獻與代表性作品。"
 >
   <section class="list-hero">
     <p class="eyebrow">Portfolio</p>
     <h1>作品集</h1>
-    <p class="lede">早期接案、產品開發與資料應用中較具代表性的作品。這些案例補足演講紀錄之外的實作背景。</p>
+    <p class="lede">近期公開範例與開源貢獻，以及過去的產品和資料應用。</p>
   </section>
 
-  <section class="page-section portfolio-grid" aria-label="作品列表">
+  <section class="page-section" aria-labelledby="recent-works-title">
+    <div class="section-heading">
+      <p class="eyebrow">Selected work</p>
+      <h2 id="recent-works-title">近期實作與開源</h2>
+    </div>
+    <div class="card-grid">
+      {recentWorks.map((work) => (
+        <article class="metric-card">
+          <p class="eyebrow">{work.category}</p>
+          <h3><a href={work.url}>{work.title}</a></h3>
+          <p>{work.summary}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="page-section portfolio-grid" aria-label="歷年作品">
     {works.map((work) => (
       <article class="portfolio-card">
         <img src={withBase(work.image)} alt={work.title} loading="lazy" />

@@ -165,6 +165,7 @@ const books = defineCollection({
     books: z.array(
       z.object({
         title: z.string(),
+        authors: z.array(z.string()).optional().default([]),
         publisher: z.string().optional().default(''),
         url: z.string().optional().default(''),
         year: z.number().int().optional(),

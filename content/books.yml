@@ -1,4 +1,17 @@
 books:
+  - title: 從 Prompt 到 Product：掌握 GPT 模型 API、RAG、Agent 與 Codex 實踐指南
+    authors:
+      - 柯克（Ko Ko）
+      - 陳葵懋（Ian Chen）
+      - Ryan Chung
+    publisher: 博碩
+    url: https://www.tenlong.com.tw/products/9786264146371
+    year: 2026
+    topics:
+      - GPT API
+      - RAG
+      - AI Agent
+      - Codex
   - title: AI Agent 奇幻旅程：MCP 通往異世界金鑰（含最新 OpenAI GPT-5 範例）
     publisher: 博碩
     url: https://www.tenlong.com.tw/products/9786264142922

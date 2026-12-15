@@ -1,4 +1,15 @@
 items:
+  - id: ithome-ironman-2026-foundry-agent-security
+    title: Microsoft Foundry 的 AI Agent 攻防實戰：建立高資安與可治理的 Agent 系統
+    type: series
+    url: https://ithelp.ithome.com.tw/users/20120030/ironman/9093
+    year: 2026
+    publisher: iThome 鐵人賽
+    summary: 2026 iThome 鐵人賽 AI Security 組優選。用系列文章與實作說明如何驗證 AI Agent 的工具權限及安全防護。
+    topics:
+      - Microsoft Foundry
+      - AI Agent
+      - AI Security
   - id: blog
     title: 大魔術熊貓工程師技術部落格
     type: blog

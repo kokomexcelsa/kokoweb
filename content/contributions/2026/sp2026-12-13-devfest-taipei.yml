@@ -1,0 +1,28 @@
+id: sp2026-12-13-devfest-taipei
+legacyPath: /speech/sp2026-12-13-devfest-taipei.html
+type: speaking
+date: 2026-12-13
+title:
+  zh: "在 LangGraph Agent 使用 Google Cloud Model Armor"
+  en: "Model Armor with LangGraph agent"
+event: "DevFest Taipei 2026"
+location: "臺大博雅教學館 201"
+role: speaker
+format: in-person
+topics: ["Model Armor", "LangGraph", "Gemini", "工具授權"]
+microsoftProducts: []
+links:
+  event: "https://devfest-taipei.gdg.tw/2026/"
+  source: "https://github.com/Ko-Ko-Kirk/2026GoogleDevFestTaipei-Workshop"
+evidence:
+  - type: link
+    href: "https://devfest-taipei.gdg.tw/2026/"
+    label: "DevFest Taipei 官方議程"
+  - type: link
+    href: "https://github.com/Ko-Ko-Kirk/2026GoogleDevFestTaipei-Workshop"
+    label: "公開範例與驗證方式"
+summary:
+  zh: "用五個合成報帳案例，比較 Model Armor 掃描、Gemini 的選擇與工具是否實際執行，並公開可重跑的範例。"
+proofStatus:
+  evidence: required
+language: zh-Hant

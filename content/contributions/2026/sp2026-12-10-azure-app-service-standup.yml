@@ -1,0 +1,32 @@
+id: sp2026-12-10-azure-app-service-standup
+legacyPath: /speech/sp2026-12-10-azure-app-service-standup.html
+type: speaking
+date: 2026-12-10
+title:
+  zh: "用 App Service Builder 部署 LangGraph Agent"
+  en: "Deploying a LangGraph Agent with App Service Builder"
+event: "Azure App Service Community Standup: Ignite 2026 Recap"
+location: "線上"
+role: speaker
+format: online
+topics: ["App Service Builder", "LangGraph", "A2A", "AI coding agent"]
+microsoftProducts: ["Azure App Service", "Microsoft Agent Framework"]
+links:
+  event: "https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap.html#introducing-app-service-builder"
+  recording: "https://www.youtube.com/watch?v=VSzszTz3A38"
+  source: "https://github.com/Ko-Ko-Kirk/2026-coscup-maf-langgraph-a2a-demo/pull/31"
+evidence:
+  - type: article
+    href: "https://azure.github.io/AppService/2026/12/10/app-service-ignite-2026-standup-recap.html#introducing-app-service-builder"
+    label: "Azure App Service 團隊官方回顧"
+  - type: recording
+    href: "https://www.youtube.com/watch?v=VSzszTz3A38"
+    label: "官方直播重播"
+  - type: link
+    href: "https://github.com/Ko-Ko-Kirk/2026-coscup-maf-langgraph-a2a-demo/pull/31"
+    label: "公開範例的部署與驗證紀錄"
+summary:
+  zh: "用 AI coding agent 協助撰寫 builder.yaml，把 LangGraph 庫存服務部署到 Azure App Service；Mac 上的用戶端留在本機，透過 A2A 驗證整個流程。日期依主辦方公開回顧。"
+proofStatus:
+  evidence: required
+language: en
