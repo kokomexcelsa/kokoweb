@@ -25,8 +25,13 @@ evidence:
   - type: link
     href: "https://github.com/Ko-Ko-Kirk/2026-coscup-maf-langgraph-a2a-demo/pull/31"
     label: "公開範例的部署與驗證紀錄"
+  - type: screenshot
+    src: /sp-photos/url-photos/20261210-azure-builder-recap.png
+    alt: "Azure App Service 官方回顧：Microsoft MVP Ko Ko 具名示範 App Service Builder"
+    label: "Azure App Service 官方回顧：Microsoft MVP Ko Ko 具名示範 App Service Builder"
 summary:
   zh: "用 AI coding agent 協助撰寫 builder.yaml，把 LangGraph 庫存服務部署到 Azure App Service；Mac 上的用戶端留在本機，透過 A2A 驗證整個流程。日期依主辦方公開回顧。"
 proofStatus:
-  evidence: required
+  eventPage: found
+  evidence: public-link-and-screenshot
 language: en

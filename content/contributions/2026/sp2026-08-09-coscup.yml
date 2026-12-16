@@ -17,8 +17,13 @@ evidence:
   - type: link
     href: "https://pretalx.coscup.org/coscup-2026/talk/WDF9UG/"
     label: "COSCUP 官方議程"
+  - type: screenshot
+    src: /sp-photos/url-photos/20260809-coscup-agenda.png
+    alt: "COSCUP 官方議程：Ko Ko、講者照片、講題與 2026 年 8 月 9 日場次"
+    label: "COSCUP 官方議程：Ko Ko、講者照片、講題與 2026 年 8 月 9 日場次"
 summary:
   zh: "從原始碼看 Agent、Handoff 與工作流程執行器，再和 LangGraph、OpenAI Agents SDK 對照：流程控制交給模型，還是交給明確的工作流程？"
 proofStatus:
-  evidence: required
+  eventPage: found
+  evidence: public-link-and-screenshot
 language: zh-Hant

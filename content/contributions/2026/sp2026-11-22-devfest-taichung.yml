@@ -17,8 +17,17 @@ evidence:
   - type: link
     href: "https://gdg.community.dev/events/details/google-gdg-taichung-presents-devfest-taichung-2026/"
     label: "GDG Taichung 官方議程"
+  - type: screenshot
+    src: /sp-photos/url-photos/20261122-devfest-taichung-agenda.png
+    alt: "GDG Taichung 官方議程：Ko Ko（大魔術熊貓工程師）與講題"
+    label: "GDG Taichung 官方議程：Ko Ko（大魔術熊貓工程師）與講題"
+  - type: screenshot
+    src: /sp-photos/url-photos/20261122-devfest-taichung-speaker.png
+    alt: "GDG Taichung 官方講者卡：Ko Ko 姓名與照片"
+    label: "GDG Taichung 官方講者卡：Ko Ko 姓名與照片"
 summary:
   zh: "用 LangGraph 與 Google Cloud Model Armor 說明如何分開處理內容安全、工具完整性、身分權限和執行稽核。"
 proofStatus:
-  evidence: required
+  eventPage: found
+  evidence: public-link-and-screenshot
 language: zh-Hant

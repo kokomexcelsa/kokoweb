@@ -21,8 +21,13 @@ evidence:
   - type: link
     href: "https://github.com/Ko-Ko-Kirk/2026GoogleDevFestTaipei-Workshop"
     label: "公開範例與驗證方式"
+  - type: screenshot
+    src: /sp-photos/url-photos/20261213-devfest-taipei-agenda.png
+    alt: "GDG Taipei 官方議程：KoKo、講題與博雅 201 場次"
+    label: "GDG Taipei 官方議程：KoKo、講題與博雅 201 場次"
 summary:
   zh: "用五個合成報帳案例，比較 Model Armor 掃描、Gemini 的選擇與工具是否實際執行，並公開可重跑的範例。"
 proofStatus:
-  evidence: required
+  eventPage: found
+  evidence: public-link-and-screenshot
 language: zh-Hant
